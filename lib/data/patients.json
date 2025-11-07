@@ -1,0 +1,29 @@
+[
+  {
+    "id": "dbde31f6-8d57-466b-8f33-d6c345facfbf",
+    "fullName": "Jame",
+    "gender": "male",
+    "age": 24,
+    "birthDate": "2001-02-02T00:00:00.000",
+    "phoneNum": "0987654",
+    "illness": "neuron signal blockage"
+  },
+  {
+    "id": "44003007-e2e9-4a6b-84f6-9db09331e6f3",
+    "fullName": "Linda",
+    "gender": "female",
+    "age": 25,
+    "birthDate": "2000-02-29T00:00:00.000",
+    "phoneNum": "09876543",
+    "illness": "Not yet prescribe"
+  },
+  {
+    "id": "3e5c038c-da50-440c-befc-0a5d589af1ca",
+    "fullName": "Less lisa",
+    "gender": "female",
+    "age": 25,
+    "birthDate": "2000-10-20T00:00:00.000",
+    "phoneNum": "0987654321",
+    "illness": "brain damage"
+  }
+]

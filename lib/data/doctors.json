@@ -1,0 +1,32 @@
+[
+  {
+    "id": "a244c309-a045-4e51-8cf0-3d147094a144",
+    "fullName": "Mike Michel",
+    "gender": "male",
+    "age": 30,
+    "birthDate": "1995-06-10T00:00:00.000",
+    "phoneNum": "018392737",
+    "specialization": "Cardiology",
+    "occupiedTime": []
+  },
+  {
+    "id": "b915326f-5e6b-4428-bcfb-76696c4e3628",
+    "fullName": "Elizabeth jane",
+    "gender": "female",
+    "age": 27,
+    "birthDate": "1998-10-15T00:00:00.000",
+    "phoneNum": "098765456",
+    "specialization": "Neurological",
+    "occupiedTime": ["2025-11-10T12:20:00.000"]
+  },
+  {
+    "id": "370a52f0-b0ff-4f37-8206-d68e72b96687",
+    "fullName": "Launa list",
+    "gender": "female",
+    "age": 30,
+    "birthDate": "1995-02-02T00:00:00.000",
+    "phoneNum": "0987654321",
+    "specialization": "Neurological",
+    "occupiedTime": []
+  }
+]
